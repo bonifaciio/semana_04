@@ -1,0 +1,11 @@
+body {
+  min-height: 100vh;
+}
+
+.navbar .nav-link {
+  opacity: 0.92;
+}
+
+.navbar .nav-link:hover {
+  opacity: 1;
+}

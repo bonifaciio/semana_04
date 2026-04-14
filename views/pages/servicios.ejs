@@ -1,0 +1,20 @@
+<%- include('../partials/header') %>
+
+<section class="p-4 p-md-5 bg-white rounded-3 shadow-sm">
+  <h1 class="display-6 fw-bold"><%= heading %></h1>
+  <p class="lead">Conoce nuestros servicios principales:</p>
+  <div class="row g-3 mt-1">
+    <% services.forEach((service) => { %>
+      <div class="col-12 col-md-4">
+        <article class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <h2 class="h5"><%= service %></h2>
+            <p class="mb-0 text-secondary">Soluciones adaptadas a tus necesidades.</p>
+          </div>
+        </article>
+      </div>
+    <% }) %>
+  </div>
+</section>
+
+<%- include('../partials/footer') %>
