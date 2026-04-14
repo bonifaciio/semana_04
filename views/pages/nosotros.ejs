@@ -1,9 +1,25 @@
 <%- include('../partials/header') %>
 
-<section class="p-4 p-md-5 bg-white rounded-3 shadow-sm">
-  <h1 class="display-6 fw-bold"><%= heading %></h1>
+<section class="hero-shell p-4 p-md-5 rounded-4">
+  <p class="eyebrow mb-2">Quienes somos</p>
+  <h1 class="display-6 hero-title mb-3"><%= heading %></h1>
   <p class="lead"><%= description %></p>
-  <p>Este sitio ahora usa vistas dinamicas con EJS para reutilizar estructura y contenido.</p>
+  <p class="mb-0">Este sitio usa Express + EJS para construir paginas reutilizables con una base visual moderna.</p>
+</section>
+
+<section class="row g-3 mt-2">
+  <div class="col-12 col-md-6">
+    <article class="info-card h-100">
+      <h2 class="h5">Mision</h2>
+      <p class="mb-0">Crear soluciones web que sean simples de usar y faciles de mantener.</p>
+    </article>
+  </div>
+  <div class="col-12 col-md-6">
+    <article class="info-card h-100">
+      <h2 class="h5">Vision</h2>
+      <p class="mb-0">Escalar productos digitales con buena arquitectura y una experiencia visual clara.</p>
+    </article>
+  </div>
 </section>
 
 <%- include('../partials/footer') %>

@@ -1,12 +1,20 @@
 <%- include('../partials/header') %>
 
-<section class="p-4 p-md-5 bg-white rounded-3 shadow-sm">
-  <h1 class="display-6 fw-bold"><%= heading %></h1>
-  <p class="lead"><%= description %></p>
-  <ul class="list-group list-group-flush">
-    <li class="list-group-item px-0"><strong>Email:</strong> contacto@demo01.com</li>
-    <li class="list-group-item px-0"><strong>Telefono:</strong> +51 999 999 999</li>
-  </ul>
+<section class="hero-shell p-4 p-md-5 rounded-4">
+  <div class="row g-4 align-items-center">
+    <div class="col-12 col-lg-7">
+      <p class="eyebrow mb-2">Canales de contacto</p>
+      <h1 class="display-6 hero-title mb-3"><%= heading %></h1>
+      <p class="lead mb-0"><%= description %></p>
+    </div>
+    <div class="col-12 col-lg-5">
+      <article class="contact-card">
+        <p class="mb-2"><strong>Email:</strong> contacto@demo01.com</p>
+        <p class="mb-3"><strong>Telefono:</strong> +51 999 999 999</p>
+        <a href="mailto:contacto@demo01.com" class="btn btn-brand w-100">Enviar correo</a>
+      </article>
+    </div>
+  </div>
 </section>
 
 <%- include('../partials/footer') %>

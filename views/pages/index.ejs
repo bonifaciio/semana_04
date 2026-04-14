@@ -1,8 +1,50 @@
 <%- include('../partials/header') %>
 
-<section class="p-4 p-md-5 bg-white rounded-3 shadow-sm">
-  <h1 class="display-6 fw-bold"><%= heading %></h1>
-  <p class="lead mb-0"><%= description %></p>
+<section class="hero-shell p-4 p-md-5 rounded-4">
+  <div class="row g-4 align-items-center">
+    <div class="col-12 col-lg-7">
+      <p class="eyebrow mb-2">Sitio dinamico con Express</p>
+      <h1 class="display-5 hero-title mb-3"><%= heading %></h1>
+      <p class="lead mb-4"><%= description %></p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="/servicios" class="btn btn-brand px-4">Ver servicios</a>
+        <a href="/contactenos" class="btn btn-outline-dark px-4">Contactar</a>
+      </div>
+    </div>
+    <div class="col-12 col-lg-5">
+      <div class="metric-grid">
+        <article class="metric-card">
+          <p class="metric-value">4</p>
+          <p class="metric-label">Paginas conectadas</p>
+        </article>
+        <article class="metric-card">
+          <p class="metric-value">100%</p>
+          <p class="metric-label">Diseño responsive</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="row g-3 mt-2">
+  <div class="col-12 col-md-4">
+    <article class="info-card h-100">
+      <h2 class="h5 mb-2">Rutas claras</h2>
+      <p class="mb-0">Navegacion limpia y separacion por modulos para mantener el proyecto ordenado.</p>
+    </article>
+  </div>
+  <div class="col-12 col-md-4">
+    <article class="info-card h-100">
+      <h2 class="h5 mb-2">Plantillas EJS</h2>
+      <p class="mb-0">Componentes reutilizables con parciales para evitar duplicacion de estructura.</p>
+    </article>
+  </div>
+  <div class="col-12 col-md-4">
+    <article class="info-card h-100">
+      <h2 class="h5 mb-2">Bootstrap</h2>
+      <p class="mb-0">Base visual consistente para escalar interfaces rapidamente.</p>
+    </article>
+  </div>
 </section>
 
 <%- include('../partials/footer') %>
